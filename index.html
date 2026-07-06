@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Real-POCQi Explorer</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <h1>Real-POCQi Explorer</h1>
+          <div class="meta-line">
+            <span id="dataset-status">Loading dataset</span>
+            <a href="https://huggingface.co/datasets/jjfenglab/Real-POCQi" target="_blank" rel="noreferrer">Source</a>
+            <a href="./data/answers_with_questions.csv" download>CSV</a>
+          </div>
+        </div>
+        <nav class="tabs" aria-label="Views">
+          <button class="tab is-active" type="button" data-view="browse">Browse</button>
+          <button class="tab" type="button" data-view="leaderboard">Leaderboard</button>
+          <button class="tab" type="button" data-view="pairs">Pairs</button>
+        </nav>
+      </header>
+
+      <section class="stats" aria-label="Dataset summary">
+        <div class="stat">
+          <span class="stat-value" id="question-count">-</span>
+          <span class="stat-label">Questions</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="answer-count">-</span>
+          <span class="stat-label">Answers</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="rating-count">-</span>
+          <span class="stat-label">Ratings</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="provider-count">-</span>
+          <span class="stat-label">Providers</span>
+        </div>
+      </section>
+
+      <main class="workspace">
+        <aside class="filters" aria-label="Filters">
+          <label class="field">
+            <span>Search</span>
+            <input id="search-input" type="search" placeholder="question, answer, provider" />
+          </label>
+
+          <label class="field">
+            <span>Specialty</span>
+            <select id="specialty-select"></select>
+          </label>
+
+          <label class="field">
+            <span>Axis</span>
+            <select id="axis-select"></select>
+          </label>
+
+          <label class="field">
+            <span>Render</span>
+            <select id="render-select"></select>
+          </label>
+
+          <div class="field">
+            <span>Providers</span>
+            <div class="provider-grid" id="provider-filter"></div>
+          </div>
+
+          <div class="field">
+            <span>Compare</span>
+            <div class="compare-controls">
+              <select id="compare-a"></select>
+              <select id="compare-b"></select>
+            </div>
+          </div>
+
+          <div class="filter-actions">
+            <button type="button" id="reset-filters">Reset</button>
+          </div>
+        </aside>
+
+        <section class="view-stack">
+          <section class="view is-active" id="browse-view" aria-label="Browse answers">
+            <div class="question-list-shell">
+              <div class="list-header">
+                <strong id="filtered-count">0 questions</strong>
+                <button type="button" id="toggle-density">Compact</button>
+              </div>
+              <div class="question-list" id="question-list"></div>
+            </div>
+
+            <article class="detail-panel" id="detail-panel">
+              <div class="empty-state">Loading</div>
+            </article>
+          </section>
+
+          <section class="view" id="leaderboard-view" aria-label="Leaderboard">
+            <div class="section-title">
+              <h2>Provider Preference Share</h2>
+              <span id="leaderboard-subtitle"></span>
+            </div>
+            <div class="leaderboard" id="leaderboard"></div>
+          </section>
+
+          <section class="view" id="pairs-view" aria-label="Pairwise matrix">
+            <div class="section-title">
+              <h2>Pairwise Preference Matrix</h2>
+              <span id="pairs-subtitle"></span>
+            </div>
+            <div class="matrix-shell" id="pairwise-matrix"></div>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer-note">
+        Dataset answers are AI-generated clinical responses from the benchmark and should be independently verified.
+      </footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

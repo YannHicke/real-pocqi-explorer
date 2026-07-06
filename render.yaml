@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: real-pocqi-explorer
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: "."
+    autoDeployTrigger: commit
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: sameorigin
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /data/*
+        name: Cache-Control
+        value: public, max-age=3600
