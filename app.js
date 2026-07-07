@@ -14,6 +14,7 @@ const state = {
 };
 
 const providerColors = {
+  "chatgpt-curate-mcp-one-by-one": "#6d5bd0",
   "claude-opus-4-8": "#2f5f98",
   "gemini-3.1-pro": "#a55f13",
   "gpt-5.5": "#0f766e",
@@ -190,15 +191,17 @@ function hydrateControls() {
   els.compareB.value = state.compareB;
 
   els.providerFilter.innerHTML = metadata.providers
-    .map(
-      (provider) => `
+    .map((provider) => {
+      const count = metadata.provider_answer_counts?.[provider];
+      const countLabel = Number.isFinite(count) ? ` <span class="provider-count">${count} answers</span>` : "";
+      return `
         <label class="provider-toggle">
           <input type="checkbox" value="${escapeHtml(provider)}" checked />
           <span class="provider-dot" style="background:${providerColors[provider] ?? "#66706c"}"></span>
-          <span>${escapeHtml(providerLabel(provider))}</span>
+          <span class="provider-toggle-text">${escapeHtml(providerLabel(provider))}${countLabel}</span>
         </label>
-      `,
-    )
+      `;
+    })
     .join("");
 
   els.providerFilter.querySelectorAll("input").forEach((checkbox) => {
@@ -401,6 +404,7 @@ function renderLeaderboard(questions) {
   });
 
   const rows = Object.values(stats)
+    .filter((item) => item.rows > 0)
     .map((item) => ({
       ...item,
       share: item.possible ? item.points / item.possible : 0,
@@ -432,12 +436,17 @@ function renderLeaderboard(questions) {
 }
 
 function renderPairs(questions) {
-  const providers = activeProviders();
   const ratings = getRatingsForQuestions(questions).filter(matchesRatingFilters).filter(matchesProviderFilters);
+  const ratedProviders = new Set();
+  ratings.forEach((rating) => {
+    ratedProviders.add(rating.slot_a_provider);
+    ratedProviders.add(rating.slot_b_provider);
+  });
+  const providers = activeProviders().filter((provider) => ratedProviders.has(provider));
   els.pairsSubtitle.textContent = subtitleFor(ratings.length);
 
   if (providers.length < 2) {
-    els.pairs.innerHTML = `<div class="empty-state">Select at least two providers</div>`;
+    els.pairs.innerHTML = `<div class="empty-state">Select at least two providers with pairwise ratings</div>`;
     return;
   }
 
@@ -564,6 +573,7 @@ function subtitleFor(rows) {
 
 function providerLabel(provider) {
   return provider
+    .replace("chatgpt-curate-mcp-one-by-one", "ChatGPT + Curate MCP")
     .replace("claude-opus-4-8", "Claude Opus 4.8")
     .replace("gemini-3.1-pro", "Gemini 3.1 Pro")
     .replace("gpt-5.5", "GPT-5.5")

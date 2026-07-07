@@ -41188,6 +41188,13 @@ Citalopram is available as 10 mg, 20 mg, and 40 mg scored tablets, as well as an
 - Distinguish withdrawal symptoms (onset within 2–4 days, often include sensory disturbances and dizziness) from depressive relapse (typically gradual onset over weeks).
 
 Would you like to explore the evidence on using concurrent CBT or other psychological interventions to reduce relapse risk during antidepressant discontinuation?",What is the recommended approach to gradually discontinue citalopram 40mg after being on it for a decade?,Psychiatry
+77f92479-02f9-4a4e-b916-467529049526,chatgpt-curate-mcp-one-by-one,"Yes—in many cases a single dose of diphenhydramine (Benadryl) can be taken after cetirizine (Zyrtec) if symptoms are not adequately controlled, because they are different antihistamines. However, combining them is not routinely recommended due to additive drowsiness, dizziness, impaired coordination, dry mouth, and confusion, with older adults being more susceptible.
+
+For a mild allergic reaction (e.g., limited itching or hives without breathing difficulty), it is often reasonable to continue cetirizine alone, as it may take 1–2 hours to reach peak effect. If additional symptom relief is needed, diphenhydramine may help but the patient should avoid driving, alcohol, and other sedating medications.
+
+Seek emergency care immediately if there is difficulty breathing, throat/tongue swelling, fainting, or rapidly worsening symptoms—Benadryl is not a substitute for epinephrine in anaphylaxis.
+
+People with glaucoma, urinary retention, enlarged prostate, severe liver disease, or those taking other sedating drugs should consult a clinician before using diphenhydramine. The available Curate search did not identify a directly relevant antihistamine-specific source for this question.",Can a 55-year-old woman safely take Benadryl for a mild allergic reaction if she already took Zyrtec 10mg about an hour ago?,Allergy & Immunology
 77f92479-02f9-4a4e-b916-467529049526,claude-opus-4-8,"I can offer some general information, but please keep in mind I'm not a medical professional, and for any active allergic reaction it's best to check with a pharmacist, doctor, or call a nurse hotline.
 
 ### The short answer
@@ -45946,6 +45953,12 @@ Estimated Response Rate From the Meta-analysis of Long-term Placebo for Short-te
 - **Safety trade-offs**: Bimekizumab carries a notably higher rate of oral candidiasis (~19% vs ~3% with secukinumab). IL-23 inhibitors generally have the most favorable safety profile among the newer agents.
 
 Would you like to explore how these PASI 100 rates compare in bio-naïve versus bio-experienced patients, or the durability of complete clearance beyond 1 year across these agents?",What are the PASI 100 response rates at 6 months across all biologic therapies used for psoriasis?,Dermatology
+86adf51b-ab0b-48e3-8e81-326d2329865a,chatgpt-curate-mcp-one-by-one,"There is no validated CD4 count threshold for discontinuing Pneumocystis jirovecii pneumonia (PCP) prophylaxis in non-HIV patients receiving prolonged corticosteroids. Unlike HIV (where prophylaxis is typically stopped after CD4 >200 cells/µL for ≥3 months with virologic suppression), decisions during a corticosteroid taper are based on immunosuppressive exposure, not CD4 count.
+
+Practical approach:
+- Continue PCP prophylaxis while the patient remains at substantial risk (e.g., prednisone ≥20 mg/day for ≥4 weeks, especially with additional immunosuppressants or other risk factors).
+- Discontinue once the corticosteroid dose has been tapered below the risk threshold (commonly <15–20 mg/day prednisone equivalent) and other significant immunosuppressive factors have resolved.
+- Routine CD4 monitoring is not recommended to guide discontinuation in this setting.",At what CD4 count or clinical threshold can PCP prophylaxis be safely discontinued during an extended corticosteroid taper?,Allergy & Immunology
 86adf51b-ab0b-48e3-8e81-326d2329865a,claude-opus-4-8,"There is no single universally agreed-upon threshold, but the consensus in non-HIV patients on corticosteroids centers on the **steroid dose itself rather than a CD4 count**. Here is what the evidence supports:
 
 ### The general rule: dose-based discontinuation
@@ -60955,6 +60968,12 @@ FeatureDrug-InducedLeukemic InfiltrationHereditary FibromatosisInflammatoryRefer
 Early diagnosis is particularly important to exclude oral malignancy and hematologic disease, as gingival enlargement may be the initial presenting sign of AML even before hematologic abnormalities appear on routine blood work.
 
 Would you like to explore the management algorithm for drug-induced gingival enlargement, including evidence for drug substitution, azithromycin as an adjunct, and surgical timing?",What is the diagnostic evaluation for gingival enlargement?,Dermatology
+ba0a05cb-760d-43a7-a256-f39d1727abb1,chatgpt-curate-mcp-one-by-one,"Yes. Corticosteroids can exacerbate Kaposi sarcoma (KS) and should be used with caution in an AIDS patient who has extensive KS, even when treating immune reconstitution inflammatory syndrome (IRIS).
+
+- Glucocorticoids have been associated with progression or flare of HHV-8–associated KS, including rapid worsening of cutaneous and visceral disease.
+- In MAC-associated IRIS, corticosteroids may be appropriate for moderate to severe inflammatory manifestations when clinically necessary, but the potential benefit must be weighed against the risk of worsening KS.
+- Management should prioritize effective ART, appropriate antimycobacterial therapy, and systemic KS treatment (e.g., liposomal doxorubicin or paclitaxel for advanced disease). If corticosteroids are unavoidable, use the lowest effective dose for the shortest duration with close monitoring for KS progression.
+- Given the coexistence of disseminated MAC IRIS and extensive KS, involvement of HIV and oncology specialists is recommended to individualize therapy.","If an AIDS patient is experiencing immune reconstitution inflammatory syndrome with disseminated MAC and extensive Kaposi sarcoma, should there be concern that corticosteroid therapy could exacerbate the Kaposi sarcoma?",Allergy & Immunology
 ba0a05cb-760d-43a7-a256-f39d1727abb1,claude-opus-4-8,"Yes—this is a legitimate and serious concern. There is substantial evidence that corticosteroids can worsen Kaposi sarcoma (KS) in HIV-infected patients, and this risk is particularly relevant in your scenario where the patient already has extensive KS alongside MAC-IRIS.
 
 ### The evidence for steroid-driven KS worsening
@@ -67025,6 +67044,21 @@ Here is the rationale:
 - Endoscopy within 24 hours should still be considered to characterize the bleeding source and guide the duration and intensity of ongoing acid suppression.
 
 Would you like to explore the indications for endoscopy and risk stratification (e.g., Glasgow-Blatchford score) in this clinical scenario to determine whether endoscopy can be safely deferred?",What PPI would you use for a patient who had a single episode of coffee ground material in their NG tube with no ongoing bleeding and who has been successfully extubated?,Critical Care
+cfde7cc4-1d3e-444f-abde-0dbb141ef495,chatgpt-curate-mcp-one-by-one,"### Evaluating immune reconstitution after discontinuation of antiretroviral therapy (ART)
+
+Immune recovery generally cannot be reliably assessed after stopping ART, because treatment interruption typically leads to rapid HIV viral rebound, CD4 decline, immune activation, and increased risk of opportunistic infections and clinical events. Routine ART interruption is not recommended except in exceptional research or clinical circumstances.
+
+Assessment should include:
+- HIV RNA viral load: detect virologic rebound.
+- CD4+ T-cell count (and CD4% when helpful): monitor loss of immune reconstitution and estimate opportunistic infection risk.
+- Clinical evaluation: assess for opportunistic infections, constitutional symptoms, and immune-mediated complications.
+- Additional tests (selected patients): CD8 count/CD4:CD8 ratio, CBC, and inflammatory markers are primarily adjunctive or research tools rather than routine measures of immune reconstitution.
+
+Clinical interpretation:
+- Sustained immune reconstitution is best demonstrated while maintaining durable viral suppression on ART.
+- Falling CD4 counts or recurrent infections after ART discontinuation indicate loss of immune recovery and warrant prompt reinitiation of ART, unless a specific contraindication exists.
+
+Curate MCP search did not retrieve topic-specific HIV guidance for this query; the response reflects current standard HIV clinical practice.",Evaluating immune reconstitution following discontinuation of antiretroviral therapy,Allergy & Immunology
 cfde7cc4-1d3e-444f-abde-0dbb141ef495,claude-opus-4-8,"### Evaluating Immune Reconstitution Following Discontinuation of Antiretroviral Therapy
 
 This is an important topic in HIV cure research, where antiretroviral therapy (ART) is deliberately paused—a procedure called an **analytical treatment interruption (ATI)**—to assess immune control of the virus. Here is an overview of how immune reconstitution and immunologic parameters are evaluated in this context.
@@ -73166,6 +73200,12 @@ Assuming a focused neurologic exam and hip exam (internal rotation, FABER test, 
 - **Initial management** while awaiting imaging: NSAIDs, activity modification favoring flexion-based exercises (e.g., cycling, swimming), and physical therapy.
 
 Has a lumbar MRI already been obtained, or were the imaging findings limited to plain radiographs? Also, are there any associated neurologic symptoms such as leg numbness, tingling, or weakness?","What is the most likely diagnosis in a 50-year-old male presenting with anterolateral hip pain that worsens with prolonged standing, is relieved by sitting, ambulation, and forward flexion, has 2 hours of morning stiffness, and has imaging showing lumbar degenerative disc disease with normal hip and sacroiliac joint findings?",Orthopedics
+e9e709df-ac87-42be-86e7-d70e6aa40d5d,chatgpt-curate-mcp-one-by-one,"Yes, in many patients with CKD stage 3—but renal function matters.
+
+- Triumeq (dolutegravir/abacavir/lamivudine) can generally be used if estimated creatinine clearance/eGFR is ≥30 mL/min.
+- In patients with CrCl 30–49 mL/min, the fixed-dose combination may result in higher lamivudine exposure. Monitor for hematologic toxicity (e.g., neutropenia, anemia); if dose adjustment of lamivudine becomes necessary, switch to the individual components rather than the fixed-dose tablet.
+- Do not use Triumeq if CrCl <30 mL/min, because the lamivudine dose cannot be adjusted within the fixed-dose combination.
+- No renal dose adjustment is required for dolutegravir or abacavir; the renal limitation is driven by lamivudine.",Can Triumeq be safely used in patients with chronic kidney disease stage 3?,Allergy & Immunology
 e9e709df-ac87-42be-86e7-d70e6aa40d5d,claude-opus-4-8,"I'll share what the current prescribing information and guidelines indicate, but please note this is general information—decisions should be made by the prescribing clinician.
 
 ### Short Answer
